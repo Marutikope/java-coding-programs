@@ -13,6 +13,6 @@ public class Program3_SmallestElement {
                 smallest = arr[i];
             }
         }
-        System.out.println("Largest: " + smallest);
+        System.out.println("Smallest: " + smallest);
     }
 }
